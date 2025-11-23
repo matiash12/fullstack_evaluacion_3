@@ -1,7 +1,7 @@
 // src/views/Offers.js
 
 import { Container, Row, Col, Alert } from 'react-bootstrap';
-import { useAppState } from '../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../context/CartContext'; 
 import ProductCard from '../components/ProductCard';
 
 const Offers = () => {

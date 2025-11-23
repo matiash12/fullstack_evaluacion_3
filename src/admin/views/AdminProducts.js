@@ -18,7 +18,7 @@ const AdminProducts = () => {
             <div className="d-flex justify-content-between align-items-center mb-4">
                 <h2>Administrar Productos</h2>
                 <div>
-                    {/* --- NUEVO BOTÓN DE STOCK CRÍTICO --- */}
+                    {/* ---  BOTÓN DE STOCK CRÍTICO --- */}
                     <Button as={Link} to="/admin/productos/criticos" variant="danger" className="me-2">
                         Ver Stock Crítico
                     </Button>

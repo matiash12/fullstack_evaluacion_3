@@ -21,7 +21,7 @@ const Home = () => {
         'Periféricos': 'https://www.shutterstock.com/image-vector/computer-accessories-set-pc-equipment-260nw-2372532743.jpg',
         'Audio': 'https://cdn.shopify.com/s/files/1/0528/8008/1052/t/8/assets/boseqc35ii-1637766217367.jpg?v=1637766218',
         'Mobiliario': 'https://www.ikea.com/ext/ingkadam/m/3a0bffcc44af0b84/original/PH181139.jpg?f=s',
-        // Añade más si creaste otras categorías
+        
     };
     // Tomamos solo las primeras categorías si hay muchas
     const displayedCategories = categories.slice(0, 5); 
@@ -32,7 +32,7 @@ const Home = () => {
             {/* --- SECCIÓN BANNER --- */}
             <Row className="mb-5">
                 <Col>
-                    {/* Puedes reemplazar esto con un componente Carousel de react-bootstrap si quieres */}
+                    {/*  */}
                     <Image 
                         src="https://img.freepik.com/vector-premium/banner-horizontal-evento-promocion-venta-descuento_554907-284.jpg" 
                         fluid 

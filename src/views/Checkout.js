@@ -111,7 +111,7 @@ const Checkout = () => {
                     <h4>Resumen de tu compra</h4>
                     <p>Total a pagar: <strong>{formatPrice(cartTotal)}</strong></p>
                     <hr/>
-                    {/* Aquí podrías mapear cartItems si quieres mostrar los productos */}
+                    {/* Aquí podríamos mapear cartItems si quieres mostrar los productos */}
                 </Col>
             </Row>
         </Container>

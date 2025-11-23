@@ -1,7 +1,7 @@
 // src/admin/views/Dashboard.js
 
 import { Card, Col, Row, Table, Alert, Button } from 'react-bootstrap';
-import { useAppState } from '../../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../../context/CartContext'; 
 import { Link } from 'react-router-dom';
 
 const Dashboard = () => {

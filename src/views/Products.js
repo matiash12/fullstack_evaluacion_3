@@ -2,7 +2,7 @@
 
 import { Container, Row, Col } from 'react-bootstrap';
 // --- IMPORTANTE: Importar el Contexto ---
-import { useAppState } from '../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../context/CartContext'; 
 
 import ProductCard from '../components/ProductCard'; 
 

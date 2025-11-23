@@ -1,14 +1,12 @@
 // src/components/ProductCard.js
 import React from 'react';
 import { Card, Button } from 'react-bootstrap';
-import { useAppState } from '../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../context/CartContext'; 
 
 const ProductCard = ({ product }) => {
   const { addToCart, formatPrice } = useAppState();
 
-  // --- IMPORTANTE: URL de la imagen ---
-  // Si 'product.image' existe y no está vacío, úsalo.
-  // Si no, usa un placeholder genérico.
+  // Usar una imagen por defecto si no hay imagen proporcionada
   const imageUrl = product.image || 'https://via.placeholder.com/400x300';
 
   return (

@@ -31,7 +31,7 @@ const AdminReports = () => {
                 </Card.Body>
             </Card>
 
-            {/* Reporte de Ventas (CORREGIDO) */}
+            {/* Reporte de Ventas  */}
              <Card>
                 <Card.Body>
                     <Card.Title>Reporte de Ventas</Card.Title> {/* Ya no dice Simulado */}

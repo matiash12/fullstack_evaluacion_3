@@ -6,7 +6,7 @@ import { AppStateContext } from '../../context/CartContext';
 import { BrowserRouter } from 'react-router-dom';
 import AdminProducts from './AdminProducts';
 
-// (Quitamos el 'import jasmineDom' y el 'jasmine.addMatchers' de aquí)
+
 
 // Definir datos simulados
 const mockProducts = [

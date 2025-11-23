@@ -6,7 +6,7 @@ import ProductCard from './ProductCard';
 import { AppStateContext } from '../context/CartContext'; 
 import { BrowserRouter } from 'react-router-dom';
 
-// (Quitamos el 'import * as jasmineDom' y el 'jasmine.addMatchers' de aquí)
+
 
 // Definir los spies de Jasmine
 const mockAddToCart = jasmine.createSpy('addToCart');
@@ -43,14 +43,14 @@ describe('ProductCard Component (Jasmine/RTL)', () => {
 
   // --- Prueba de Renderizado ---
   it('debería renderizar el nombre y precio del producto', () => {
-    // Esta prueba debería funcionar ahora
+    
     expect(screen.getByText(mockProduct.name)).toBeInTheDocument();
     expect(screen.getByText(mockFormatPrice(mockProduct.price))).toBeInTheDocument();
   });
 
   // --- Prueba de Eventos ---
   it('debería llamar a addToCart cuando se hace clic en el botón', () => {
-    // Esta prueba ya funcionaba
+  
     const button = screen.getByRole('button', { name: /añadir al carrito/i });
     fireEvent.click(button); 
     expect(mockAddToCart).toHaveBeenCalledTimes(1);

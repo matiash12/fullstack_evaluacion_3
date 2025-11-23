@@ -1,7 +1,7 @@
 // src/components/PrivateRoute.js
 
 import { Navigate, Outlet } from 'react-router-dom';
-import { useAppState } from '../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../context/CartContext'; 
 
 const PrivateRoute = () => {
     const { currentUser } = useAppState();

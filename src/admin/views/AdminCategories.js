@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { Table, Button, Container, Card, Form, Row, Col } from 'react-bootstrap';
-import { useAppState } from '../../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../../context/CartContext'; 
 
 const AdminCategories = () => {
     const { categories, addCategory, deleteCategory } = useAppState();

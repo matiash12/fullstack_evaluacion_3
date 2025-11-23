@@ -1,9 +1,9 @@
 // src/views/CartView.js
 
-import { Container, Row, Col, Table, Button, InputGroup, FormControl, Alert, Modal, Form } from 'react-bootstrap'; // <-- Añadir Modal y Form
-import { useNavigate } from 'react-router-dom'; // <-- Cambiado Link por useNavigate
+import { Container, Row, Col, Table, Button, InputGroup, FormControl, Alert, Modal, Form } from 'react-bootstrap'; 
+import { useNavigate } from 'react-router-dom'; // <-- Link por useNavigate
 import { useAppState } from '../context/CartContext';
-import { useState, useEffect } from 'react'; // <-- Añadir useState y useEffect
+import { useState, useEffect } from 'react'; // <-- Añadimos useState y useEffect
 
 const CartView = () => {
   const { 
@@ -158,7 +158,7 @@ const CartView = () => {
                 <Form.Label>Dirección</Form.Label>
                 <Form.Control name="address" value={formData.address} onChange={handleFormChange} readOnly={false} />
             </Form.Group>
-            {/* Aquí podrías añadir más campos si fueran necesarios */}
+            {/* Aquí podríamos añadir más campos si fueran necesarios */}
           </Form>
           <hr />
           <h5>Total a pagar: {formatPrice(cartTotal)}</h5>

@@ -21,6 +21,7 @@ import Blog from './views/Blog';
 import BlogDetail from './views/BlogDetail';
 import Contact from './views/Contact';
 import SearchView from './views/SearchView';
+import { AuthProvider } from './context/AuthContext';
 // Vistas de Admin
 import AdminLayout from './admin/components/AdminLayout';
 import Dashboard from './admin/views/Dashboard';
@@ -31,7 +32,7 @@ import AdminCategories from './admin/views/AdminCategories';
 import AdminOrders from './admin/views/AdminOrders';
 import AdminOrderDetail from './admin/views/AdminOrderDetail'; 
 
-// --- ¡ESTAS SON LAS IMPORTACIONES QUE PROBABLEMENTE FALTABAN! ---
+
 import UserPurchaseHistory from './admin/views/UserPurchaseHistory';
 import AdminCriticalStock from './admin/views/AdminCriticalStock';
 import AdminProfile from './admin/views/AdminProfile';
@@ -57,12 +58,14 @@ function App() {
   return (
     <AppStateProvider>
       <GetThemeWrapper /> {/* Componente para aplicar el tema */}
+      <AuthProvider>
       <BrowserRouter>
         <Routes>
           <Route path="/*" element={<StoreRoutes />} />
           <Route path="/admin/*" element={<AdminRoutes />} />
         </Routes>
       </BrowserRouter>
+      </AuthProvider>
     </AppStateProvider>
   );
 }

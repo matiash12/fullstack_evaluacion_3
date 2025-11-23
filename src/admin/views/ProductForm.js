@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import { Form, Button, Container, Card, Row, Col } from 'react-bootstrap';
 import { useNavigate, useParams } from 'react-router-dom';
-import { useAppState } from '../../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../../context/CartContext'; 
 
 const ProductForm = () => {
     // Obtenemos 'categories' del contexto

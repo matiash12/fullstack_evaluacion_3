@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { Container, Form, Button, Card, Alert } from 'react-bootstrap';
 import { useNavigate } from 'react-router-dom';
-import { useAppState } from '../context/CartContext'; // Asegúrate que el path sea correcto
+import { useAppState } from '../context/CartContext'; 
 
 const Login = () => {
   const [email, setEmail] = useState('');
@@ -15,7 +15,7 @@ const Login = () => {
     e.preventDefault();
     setError(''); // Limpia errores previos
 
-    // Validaciones de P1 (Asegúrate de que estas validaciones sean las que necesitas)
+    // Validaciones 
     const emailRegex = /@(duoc\.cl|profesor\.duoc\.cl|gmail\.com)$/;
     if (!emailRegex.test(email)) {
       setError('Email inválido (solo se permiten @duoc.cl, @profesor.duoc.cl, @gmail.com).');

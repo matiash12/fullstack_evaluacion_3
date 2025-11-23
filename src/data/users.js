@@ -10,12 +10,12 @@ export const users = [
   },
   {
     id: 2,
-    email: 'cliente@gmail.com', // Asegúrate de que este también sea un email válido
+    email: 'cliente@gmail.com', 
     password: '1234',
     role: 'client',
     name: 'Juan Cliente'
   },
-  // --- AÑADIR ESTE NUEVO USUARIO ---
+ 
   {
     id: 3,
     email: 'vendedor@gmail.com',

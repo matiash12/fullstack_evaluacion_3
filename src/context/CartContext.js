@@ -13,8 +13,7 @@ export const useAppState = () => useContext(AppStateContext);
 // --- FUNCIÓN HELPER PARA OBTENER TEMA INICIAL ---
 const getInitialTheme = () => {
     const storedTheme = localStorage.getItem('theme');
-    // También podrías verificar las preferencias del sistema operativo si quieres
-    // const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    
     return storedTheme || 'light'; // Default a 'light'
 };
 
@@ -46,7 +45,7 @@ export const AppStateProvider = ({ children }) => {
     }
   });
   
-  // --- NUEVO ESTADO PARA EL TEMA ---
+  // ---  ESTADO PARA EL TEMA ---
   const [theme, setTheme] = useState(getInitialTheme); // 'light' o 'dark'
 
   // --- EFECTOS (Persistencia) ---
@@ -62,14 +61,14 @@ export const AppStateProvider = ({ children }) => {
     }
   }, [currentUser]);
 
-  // --- NUEVO EFECTO PARA GUARDAR Y APLICAR TEMA ---
+  // ---  EFECTO PARA GUARDAR Y APLICAR TEMA ---
   useEffect(() => {
     localStorage.setItem('theme', theme);
     // Aplicamos el atributo directamente aquí para asegurar que se actualice
     document.documentElement.setAttribute('data-bs-theme', theme);
   }, [theme]);
   
-  // --- NUEVA FUNCIÓN PARA CAMBIAR TEMA ---
+  // ---  FUNCIÓN PARA CAMBIAR TEMA ---
   const toggleTheme = () => {
     setTheme(prevTheme => (prevTheme === 'light' ? 'dark' : 'light'));
   };

@@ -76,13 +76,10 @@ describe('Login Component (Jasmine/RTL)', () => {
     const errorAlert = screen.queryByRole('alert');
     expect(errorAlert).not.toBeInTheDocument();
 
-    // Verificamos que se llamó a login (esto sí podemos probarlo)
+    // Verificamos que se llamó a login 
     expect(mockLoginSpy).toHaveBeenCalledTimes(1);
     expect(mockLoginSpy).toHaveBeenCalledWith('test@gmail.com', 'pass123');
 
-    // --- NO PODEMOS VERIFICAR 'navigate' ---
-    // Quitamos las líneas:
-    // expect(mockNavigate).toHaveBeenCalledTimes(1);
-    // expect(mockNavigate).toHaveBeenCalledWith('/');
+    
   });
 });
